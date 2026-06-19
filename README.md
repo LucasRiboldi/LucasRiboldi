@@ -7,12 +7,10 @@
 
 ---
 
-### 🚀 Sobre mim
+### 🚀 Sobre
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
 - 💻 Foco em **desenvolvimento web full-stack** — front-end, back-end e integração com a nuvem
-- 🧩 Gosto de transformar ideias em produtos reais, com atenção a **experiência do usuário, qualidade e testes**
-- 🌱 Sempre estudando boas práticas, arquitetura limpa e novas ferramentas
 - 🤝 Aberto a colaborar em projetos e aprender com a comunidade
 
 ### 🛠️ Tecnologias & ferramentas
